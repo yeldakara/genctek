@@ -1,4 +1,4 @@
-# GençTek Bilişim Ekosistemi Tanıtım Sayfası
+krkfkfkflflfl GençTek Bilişim Ekosistemi Tanıtım Sayfası
 
 **GençTek (Genç Bilişim Ekosistemi)** hakkında temel bilgileri, vizyonu, çalışma gruplarını ve öne çıkan modelleri tanıtan basit, duyarlı (responsive) ve statik bir web sayfasıdır.
 
